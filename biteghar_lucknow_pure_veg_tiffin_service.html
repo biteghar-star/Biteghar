@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiteGhar | Ghar Jaisa Shuddh Shakahari Khana - Lucknow Tiffin Service</title>
+    <meta name="description" content="BiteGhar - 100% Pure Vegetarian Home-Style Tiffin & Meal Subscriptions in Lucknow. Fresh Lunch & Dinner delivered daily.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        saffron: {
+                            50: '#fff8ed',
+                            100: '#ffefd4',
+                            200: '#ffdba8',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                        },
+                        leaf: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                        },
+                        cream: '#fdfbf7',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar hiding for horizontal day tabs on mobile */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        @keyframes pulse-gentle {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        .animate-whatsapp {
+            animation: pulse-gentle 2.5s infinite ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-cream text-stone-800 font-sans antialiased selection:bg-saffron-200 selection:text-saffron-900">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-leaf-700 text-white text-xs sm:text-sm py-2 px-4 text-center font-medium">
+        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+            <span class="inline-flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-sm border border-white flex items-center justify-center bg-leaf-600">
+                    <span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+                </span>
+                100% Pure Vegetarian Kitchen
+            </span>
+            <span class="hidden sm:inline opacity-60">|</span>
+            <span>📍 Delivering Across Lucknow</span>
+            <span class="hidden sm:inline opacity-60">|</span>
+            <span class="bg-red-600 text-white text-[11px] font-bold px-2 py-0.5 rounded-full tracking-wide uppercase">Also on Zomato</span>
+        </div>
+    </div>
+
+    <!-- Sticky Mobile-Friendly Navbar -->
+    <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-orange-100 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-saffron-500 to-saffron-600 flex items-center justify-center text-white shadow-md shadow-saffron-500/20 group-hover:scale-105 transition-transform">
+                    <!-- Custom Tiffin + Leaf SVG Icon -->
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 10h12v9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-9Z"/>
+                        <path d="M4 10h16"/>
+                        <path d="M6 14h12"/>
+                        <path d="M9 10V7a3 3 0 0 1 6 0v3"/>
+                        <path d="M16 5c1.5-1.5 4-1.5 4-1.5s0 2.5-1.5 4c-1 1-2.5.5-2.5.5s-.5-1.5.5-2.5Z" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-stone-900">Bite<span class="text-saffron-600">Ghar</span></span>
+                    <span class="block text-[10px] sm:text-xs font-semibold text-leaf-700 -mt-1 tracking-wide">PURE VEG TIFFIN • LUCKNOW</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-stone-600">
+                <a href="#why-us" class="hover:text-saffron-600 transition-colors">Kyun BiteGhar?</a>
+                <a href="#weekly-menu" class="hover:text-saffron-600 transition-colors">Weekly Menu</a>
+                <a href="#plans" class="hover:text-saffron-600 transition-colors">Tiffin Plans</a>
+                <a href="#delivery" class="hover:text-saffron-600 transition-colors">Delivery Timings</a>
+                <a href="#contact" class="hover:text-saffron-600 transition-colors">Contact</a>
+            </nav>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a href="tel:8303665680" class="hidden sm:inline-flex items-center gap-1.5 text-sm font-bold text-stone-700 hover:text-saffron-600 px-3 py-2 rounded-xl border border-stone-200 bg-white transition">
+                    <span>📞</span> 8303665680
+                </a>
+                <a href="#order-box" class="inline-flex items-center gap-1.5 bg-saffron-600 hover:bg-saffron-700 text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow-md shadow-saffron-600/20 transition active:scale-95">
+                    <span>Order Now</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Mobile Quick Sub-Nav -->
+        <div class="md:hidden flex items-center justify-around border-t border-orange-100/80 bg-white/90 py-2 px-2 text-xs font-semibold text-stone-600">
+            <a href="#weekly-menu" class="px-2.5 py-1 rounded-lg hover:bg-saffron-50 hover:text-saffron-600">🍛 Menu</a>
+            <a href="#plans" class="px-2.5 py-1 rounded-lg hover:bg-saffron-50 hover:text-saffron-600">📦 Plans</a>
+            <a href="#delivery" class="px-2.5 py-1 rounded-lg hover:bg-saffron-50 hover:text-saffron-600">⏰ Timings</a>
+            <a href="#contact" class="px-2.5 py-1 rounded-lg hover:bg-saffron-50 hover:text-saffron-600">📞 Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-8 pb-14 sm:pt-14 sm:pb-20 bg-gradient-to-b from-saffron-50/90 via-cream to-cream">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <!-- Left Copy -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <!-- Pure Veg & Hygiene Pill -->
+                    <div class="inline-flex items-center gap-2 bg-white border border-leaf-200 px-3.5 py-1.5 rounded-full shadow-sm mb-5">
+                        <span class="w-4 h-4 rounded border-2 border-leaf-600 flex items-center justify-center">
+                            <span class="w-2 h-2 rounded-full bg-leaf-600"></span>
+                        </span>
+                        <span class="text-xs sm:text-sm font-bold text-leaf-800">100% Pure Vegetarian • Hygienic Home Kitchen</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-extrabold text-stone-900 leading-[1.15] tracking-tight mb-4">
+                        Ghar Jaisa <span class="text-saffron-600">Shuddh Shakahari</span> Khana, Roz Aapke Darwaze Par!
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-6">
+                        Lucknow ke students, working professionals aur families ke liye taaza, kam tel-masale wala healthy home-style tiffin. <strong class="text-stone-800">Bina kisi preservative ke, bilkul maa ke haath jaisa swaad.</strong>
+                    </p>
+
+                    <!-- Delivery Timing Quick Badges -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 mb-7 text-xs sm:text-sm font-semibold">
+                        <div class="flex items-center gap-2 bg-white px-3.5 py-2 rounded-xl border border-orange-100 shadow-sm">
+                            <span class="text-base">☀️</span>
+                            <span>Lunch: <strong class="text-stone-900">11:00 AM – 1:00 PM</strong></span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white px-3.5 py-2 rounded-xl border border-orange-100 shadow-sm">
+                            <span class="text-base">🌙</span>
+                            <span>Dinner: <strong class="text-stone-900">7:00 PM – 9:00 PM</strong></span>
+                        </div>
+                    </div>
+
+                    <!-- Primary & Secondary CTAs -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3.5">
+                        <a href="https://wa.me/918303665680?text=Namaste%20BiteGhar!%20Mujhe%20tiffin%20subscription%20ki%20jaankari%20chahiye." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 bg-leaf-600 hover:bg-leaf-700 text-white font-bold text-base px-6 py-4 rounded-2xl shadow-lg shadow-leaf-600/25 transition active:scale-95">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                            <span>Order on WhatsApp</span>
+                        </a>
+                        <a href="#weekly-menu" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-orange-50 text-stone-800 border-2 border-orange-200 font-bold text-base px-6 py-4 rounded-2xl transition active:scale-95">
+                            <span>View Weekly Menu</span>
+                            <span>🍛</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Micro-strip -->
+                    <div class="mt-6 flex flex-wrap items-center justify-center lg:justify-start gap-4 text-xs text-stone-500 font-medium">
+                        <span>✅ Trial Meal Available</span>
+                        <span>✅ Zero Delivery Charges on Plans</span>
+                        <span class="inline-flex items-center gap-1 text-red-600 font-bold">🍽️ Also Available on Zomato</span>
+                    </div>
+                </div>
+
+                <!-- Right Custom SVG Thali Illustration Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-white rounded-3xl p-6 sm:p-8 border border-orange-100 shadow-xl shadow-orange-900/5">
+                        <!-- Floating Zomato Badge -->
+                        <div class="absolute -top-3.5 right-5 bg-red-600 text-white text-xs font-extrabold px-3.5 py-1.5 rounded-full shadow-md flex items-center gap-1.5">
+                            <span>ZOMATO</span>
+                            <span class="bg-white/20 px-1.5 py-0.5 rounded text-[10px]">LIVE</span>
+                        </div>
+
+                        <!-- Custom SVG Home-Style Thali Graphic -->
+                        <div class="w-full max-w-[290px] mx-auto my-2">
+                            <svg viewBox="0 0 320 260" class="w-full h-auto drop-shadow-md" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <!-- Table Mat -->
+                                <rect x="15" y="20" width="290" height="220" rx="28" fill="#FFF7ED" stroke="#FED7AA" stroke-width="3"/>
+                                <!-- Steel Thali Plate -->
+                                <circle cx="160" cy="130" r="98" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="5"/>
+                                <circle cx="160" cy="130" r="88" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+                                
+                                <!-- Katori 1: Dal Tadka -->
+                                <circle cx="122" cy="88" r="26" fill="#F59E0B" stroke="#D97706" stroke-width="3"/>
+                                <circle cx="122" cy="88" r="20" fill="#FBBF24"/>
+                                <path d="M115 84 Q122 79 128 86" stroke="#B91C1C" stroke-width="2.5" stroke-linecap="round"/>
+                                <circle cx="126" cy="92" r="2.5" fill="#15803D"/>
+
+                                <!-- Katori 2: Paneer / Seasonal Sabzi -->
+                                <circle cx="195" cy="88" r="26" fill="#EA580C" stroke="#C2410C" stroke-width="3"/>
+                                <circle cx="195" cy="88" r="20" fill="#F97316"/>
+                                <rect x="186" y="81" width="7" height="7" rx="1.5" fill="#FEF3C7"/>
+                                <rect x="197" y="85" width="7" height="7" rx="1.5" fill="#FEF3C7"/>
+                                <rect x="189" y="92" width="7" height="7" rx="1.5" fill="#FEF3C7"/>
+
+                                <!-- Katori 3: Raita / Salad -->
+                                <circle cx="212" cy="145" r="21" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5"/>
+                                <circle cx="208" cy="142" r="4" fill="#EF4444"/>
+                                <circle cx="217" cy="147" r="4" fill="#22C55E"/>
+                                <circle cx="209" cy="151" r="3" fill="#F97316"/>
+
+                                <!-- Steamed Rice Mound -->
+                                <ellipse cx="165" cy="176" rx="34" ry="20" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/>
+                                <circle cx="165" cy="172" r="3" fill="#78350F"/>
+
+                                <!-- Soft Phulka Rotis -->
+                                <circle cx="112" cy="148" r="29" fill="#FDE68A" stroke="#D97706" stroke-width="2"/>
+                                <circle cx="116" cy="152" r="27" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+                                <circle cx="109" cy="145" r="3" fill="#B45309" opacity="0.4"/>
+                                <circle cx="123" cy="155" r="2.5" fill="#B45309" opacity="0.4"/>
+                                <circle cx="113" cy="160" r="2" fill="#B45309" opacity="0.3"/>
+                            </svg>
+                        </div>
+
+                        <!-- Card Bottom Info -->
+                        <div class="bg-saffron-50 rounded-2xl p-4 border border-orange-100 flex items-center justify-between gap-3">
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-saffron-700">Complete Ghar Ki Thali</p>
+                                <p class="text-sm font-bold text-stone-900 mt-0.5">4 Phulka Roti • Dal • Sabzi • Rice • Salad</p>
+                            </div>
+                            <span class="shrink-0 bg-leaf-600 text-white text-xs font-extrabold px-3 py-1.5 rounded-xl">Fresh Daily</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Why BiteGhar? -->
+    <section id="why-us" class="py-12 sm:py-16 bg-white border-y border-orange-100/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-saffron-600">Hamaari Khaasiyat</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-stone-900 mt-1">Kyun Chunein <span class="text-saffron-600">BiteGhar</span> Tiffin?</h2>
+                <p class="text-sm sm:text-base text-stone-600 mt-2">Bahar ke oily aur heavy khane se chhutkara paayein. Rozana sehatmand aur swadisht ghar ka khana khayein.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Card 1 -->
+                <div class="bg-cream rounded-2xl p-6 border border-orange-100 hover:border-saffron-300 transition shadow-sm">
+                    <div class="w-12 h-12 rounded-2xl bg-leaf-100 text-leaf-700 flex items-center justify-center text-2xl mb-4">🌿</div>
+                    <h3 class="text-lg font-bold text-stone-900 mb-1.5">100% Pure Veg Kitchen</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">Alag aur shuddh shakahari rasoi. Safai aur hygiene ka poora dhyan rakha jata hai.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-cream rounded-2xl p-6 border border-orange-100 hover:border-saffron-300 transition shadow-sm">
+                    <div class="w-12 h-12 rounded-2xl bg-saffron-100 text-saffron-700 flex items-center justify-center text-2xl mb-4">🥘</div>
+                    <h3 class="text-lg font-bold text-stone-900 mb-1.5">Kam Tel & Ghar Ke Masale</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">Bina heavy cream ya artificial rang ke, roz ke khane layak halka aur paushtik bhojan.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-cream rounded-2xl p-6 border border-orange-100 hover:border-saffron-300 transition shadow-sm">
+                    <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl mb-4">🛵</div>
+                    <h3 class="text-lg font-bold text-stone-900 mb-1.5">On-Time Garam Delivery</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">Lunch (11 AM–1 PM) aur Dinner (7 PM–9 PM) ke तय samay par garma-garam tiffin delivery.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-cream rounded-2xl p-6 border border-orange-100 hover:border-saffron-300 transition shadow-sm">
+                    <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center text-2xl mb-4">⏸️</div>
+                    <h3 class="text-lg font-bold text-stone-900 mb-1.5">Flexible Pause / Skip</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">Agar aap kisi din shehar se bahar hain, toh pehle bata kar apna meal aage carry-forward karein.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Interactive Weekly Menu (Mon - Sun) -->
+    <section id="weekly-menu" class="py-14 sm:py-20 bg-cream">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-leaf-700">Roz Naya Swaad</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-stone-900 mt-1">Weekly <span class="text-saffron-600">Pure Veg</span> Menu</h2>
+                <p class="text-sm sm:text-base text-stone-600 mt-2">Somvaar se Ravivaar tak har din alag aur swadisht menu. Din chunein aur aaj ka menu dekhein:</p>
+            </div>
+
+            <!-- Day Selector Tabs -->
+            <div class="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-6" id="day-tabs">
+                <!-- Populated dynamically by JavaScript -->
+            </div>
+
+            <!-- Dynamic Menu Display Card -->
+            <div class="bg-white rounded-3xl border border-orange-200/80 shadow-lg shadow-orange-900/5 overflow-hidden">
+                <!-- Selected Day Header -->
+                <div class="bg-gradient-to-r from-saffron-600 to-saffron-500 text-white px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex items-center gap-2.5">
+                        <span class="text-2xl">📅</span>
+                        <div>
+                            <h3 id="menu-day-title" class="text-lg sm:text-xl font-extrabold">Monday (Somvaar)</h3>
+                            <p class="text-xs text-orange-100 font-medium">100% Pure Veg • Freshly Prepared</p>
+                        </div>
+                    </div>
+                    <span id="menu-special-tag" class="bg-white/20 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full">Homestyle Classic</span>
+                </div>
+
+                <!-- Lunch & Dinner Grid -->
+                <div class="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-orange-100">
+                    <!-- Lunch Column -->
+                    <div class="p-6 sm:p-8">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-2.5">
+                                <span class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl">☀️</span>
+                                <div>
+                                    <h4 class="text-lg font-extrabold text-stone-900">Lunch Menu</h4>
+                                    <p class="text-xs font-semibold text-stone-500">Delivery: 11:00 AM – 1:00 PM</p>
+                                </div>
+                            </div>
+                            <span class="w-5 h-5 rounded border-2 border-leaf-600 flex items-center justify-center" title="Pure Veg">
+                                <span class="w-2.5 h-2.5 rounded-full bg-leaf-600"></span>
+                            </span>
+                        </div>
+                        <ul id="lunch-items" class="space-y-3 text-sm sm:text-base text-stone-700 font-medium">
+                            <!-- Dynamic Items -->
+                        </ul>
+                    </div>
+
+                    <!-- Dinner Column -->
+                    <div class="p-6 sm:p-8 bg-orange-50/30">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center gap-2.5">
+                                <span class="w-10 h-10 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-xl">🌙</span>
+                                <div>
+                                    <h4 class="text-lg font-extrabold text-stone-900">Dinner Menu</h4>
+                                    <p class="text-xs font-semibold text-stone-500">Delivery: 7:00 PM – 9:00 PM</p>
+                                </div>
+                            </div>
+                            <span class="w-5 h-5 rounded border-2 border-leaf-600 flex items-center justify-center" title="Pure Veg">
+                                <span class="w-2.5 h-2.5 rounded-full bg-leaf-600"></span>
+                            </span>
+                        </div>
+                        <ul id="dinner-items" class="space-y-3 text-sm sm:text-base text-stone-700 font-medium">
+                            <!-- Dynamic Items -->
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Menu Note Footer -->
+                <div class="bg-stone-50 px-6 py-3.5 border-t border-orange-100 flex flex-wrap items-center justify-between gap-3 text-xs text-stone-600">
+                    <span>* Har meal ke saath taaza Salad, Achar aur 4 Ghee/Plain Phulka Roti milti hai.</span>
+                    <a href="#order-box" class="font-bold text-saffron-600 hover:text-saffron-700 underline">Is menu ka plan book karein →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Subscription Plans & Interactive WhatsApp Order Builder -->
+    <section id="plans" class="py-14 sm:py-20 bg-white border-t border-orange-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-saffron-600">Pocket-Friendly Plans</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-stone-900 mt-1">Apna <span class="text-saffron-600">Tiffin Subscription</span> Chunein</h2>
+                <p class="text-sm sm:text-base text-stone-600 mt-2">Pehle Trial Meal se swaad check karein, phir Weekly ya Monthly plan par bachat karein.</p>
+            </div>
+
+            <!-- 3 Plan Cards -->
+            <div class="grid md:grid-cols-3 gap-6 mb-12">
+                <!-- Plan 1: Trial Meal -->
+                <div class="rounded-3xl border-2 border-stone-200 bg-cream p-6 sm:p-7 flex flex-col justify-between hover:border-saffron-400 transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-stone-200 text-stone-800 text-xs font-bold px-3 py-1 rounded-full">1 Day Taste Test</span>
+                            <span class="text-2xl">🍱</span>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-stone-900">Trial Meal</h3>
+                        <p class="text-sm text-stone-600 mt-1">Pehli baar order kar rahe hain? Ek time ka taaza tiffin mangwa kar quality dekhein.</p>
+                        
+                        <div class="my-5 p-4 bg-white rounded-2xl border border-orange-100">
+                            <div class="flex items-baseline gap-1">
+                                <span class="text-3xl font-extrabold text-stone-900">₹89</span>
+                                <span class="text-xs font-semibold text-stone-500">/ 1 Time Meal</span>
+                            </div>
+                            <p class="text-xs text-leaf-700 font-semibold mt-1">Lunch ya Dinner (Koi bhi ek)</p>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm text-stone-700 mb-6">
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> Dal + Seasonal Sabzi</li>
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> 4 Soft Phulka Roti + Rice</li>
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> Fresh Salad & Pickle</li>
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> No Commitment</li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="selectPlanAndScroll('Trial Meal (1 Time)')" class="w-full py-3.5 px-4 rounded-xl bg-stone-900 hover:bg-stone-800 text-white font-bold text-sm transition active:scale-95">
+                        Select Trial Meal
+                    </button>
+                </div>
+
+                <!-- Plan 2: Monthly Plan (Best Value - Highlighted) -->
+                <div class="relative rounded-3xl border-2 border-saffron-500 bg-gradient-to-b from-saffron-50 to-white p-6 sm:p-7 flex flex-col justify-between shadow-xl shadow-saffron-500/10">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-saffron-600 text-white text-xs font-extrabold px-4 py-1 rounded-full shadow uppercase tracking-wider">
+                        ⭐ Most Popular • Best Value
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-3 mt-1">
+                            <span class="bg-saffron-100 text-saffron-800 text-xs font-bold px-3 py-1 rounded-full">30 Days Subscription</span>
+                            <span class="text-2xl">👑</span>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-stone-900">Monthly Plan</h3>
+                        <p class="text-sm text-stone-600 mt-1">Students aur working professionals ke liye sabse bachat wala monthly package.</p>
+                        
+                        <div class="my-5 p-4 bg-white rounded-2xl border border-saffron-200">
+                            <div class="flex items-baseline justify-between">
+                                <div>
+                                    <span class="text-3xl font-extrabold text-saffron-600">₹2,199</span>
+                                    <span class="text-xs font-semibold text-stone-500">/ month (1 Time)</span>
+                                </div>
+                            </div>
+                            <p class="text-xs text-stone-700 font-semibold mt-1.5 pt-1.5 border-t border-orange-100">
+                                Both Lunch & Dinner (60 Meals): <strong class="text-leaf-700">₹4,199/mo</strong>
+                            </p>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm text-stone-700 mb-6">
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> <strong>Free Doorstep Delivery</strong></li>
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> Sunday Special Paneer / Sweet Dish</li>
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> Easy Meal Skip / Carry-Forward</li>
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> Priority Support on WhatsApp</li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="selectPlanAndScroll('Monthly Plan (30 Days)')" class="w-full py-3.5 px-4 rounded-xl bg-saffron-600 hover:bg-saffron-700 text-white font-bold text-sm shadow-md shadow-saffron-600/20 transition active:scale-95">
+                        Select Monthly Plan
+                    </button>
+                </div>
+
+                <!-- Plan 3: Weekly Plan -->
+                <div class="rounded-3xl border-2 border-stone-200 bg-cream p-6 sm:p-7 flex flex-col justify-between hover:border-saffron-400 transition">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-leaf-100 text-leaf-800 text-xs font-bold px-3 py-1 rounded-full">7 Days Subscription</span>
+                            <span class="text-2xl">🗓️</span>
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-stone-900">Weekly Plan</h3>
+                        <p class="text-sm text-stone-600 mt-1">Ek hafte ka tension-free plan. Short stays aur exam weeks ke liye perfect.</p>
+                        
+                        <div class="my-5 p-4 bg-white rounded-2xl border border-orange-100">
+                            <div class="flex items-baseline gap-1">
+                                <span class="text-3xl font-extrabold text-stone-900">₹549</span>
+                                <span class="text-xs font-semibold text-stone-500">/ week (1 Time)</span>
+                            </div>
+                            <p class="text-xs text-stone-700 font-semibold mt-1.5 pt-1.5 border-t border-orange-100">
+                                Both Lunch & Dinner (14 Meals): <strong class="text-leaf-700">₹1,049/wk</strong>
+                            </p>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm text-stone-700 mb-6">
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> 7 Days Complete Pure Veg Menu</li>
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> Lunch ya Dinner (Ya Dono) Chunein</li>
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> Hygienic Leak-Proof Packaging</li>
+                            <li class="flex items-center gap-2"><span class="text-leaf-600 font-bold">✓</span> Free Delivery in Service Areas</li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="selectPlanAndScroll('Weekly Plan (7 Days)')" class="w-full py-3.5 px-4 rounded-xl bg-stone-900 hover:bg-stone-800 text-white font-bold text-sm transition active:scale-95">
+                        Select Weekly Plan
+                    </button>
+                </div>
+            </div>
+
+            <!-- Interactive WhatsApp Booking Form Box -->
+            <div id="order-box" class="scroll-mt-28 max-w-3xl mx-auto bg-gradient-to-br from-leaf-50 via-white to-saffron-50 rounded-3xl border-2 border-leaf-200 p-6 sm:p-10 shadow-xl">
+                <div class="text-center mb-6">
+                    <span class="inline-flex items-center gap-1.5 bg-leaf-100 text-leaf-800 text-xs font-extrabold px-3 py-1 rounded-full uppercase">
+                        ⚡ 30-Second Quick Booking
+                    </span>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-2">Seedha WhatsApp Par Tiffin Book Karein</h3>
+                    <p class="text-sm text-stone-600 mt-1">Apni details bharein — aapka order message automatic taiyar hokar BiteGhar WhatsApp par khul jayega.</p>
+                </div>
+
+                <form id="whatsapp-booking-form" class="space-y-5">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <!-- Plan Selection -->
+                        <div>
+                            <label for="plan-select" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">1. Subscription Plan Chunein</label>
+                            <select id="plan-select" class="w-full rounded-xl border-2 border-stone-200 bg-white px-4 py-3 text-sm font-semibold text-stone-800 focus:border-saffron-500 focus:outline-none">
+                                <option value="Trial Meal (1 Time)">Trial Meal (1 Time - ₹89)</option>
+                                <option value="Weekly Plan (7 Days)">Weekly Plan (7 Days - ₹549 onwards)</option>
+                                <option value="Monthly Plan (30 Days)" selected>Monthly Plan (30 Days - Best Value)</option>
+                            </select>
+                        </div>
+
+                        <!-- Meal Timing Selection -->
+                        <div>
+                            <label for="meal-type-select" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">2. Meal Timing Chunein</label>
+                            <select id="meal-type-select" class="w-full rounded-xl border-2 border-stone-200 bg-white px-4 py-3 text-sm font-semibold text-stone-800 focus:border-saffron-500 focus:outline-none">
+                                <option value="Lunch Only (11 AM - 1 PM)">☀️ Lunch Only (11:00 AM – 1:00 PM)</option>
+                                <option value="Dinner Only (7 PM - 9 PM)">🌙 Dinner Only (7:00 PM – 9:00 PM)</option>
+                                <option value="Both Lunch & Dinner" selected>☀️+🌙 Both Lunch & Dinner</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <!-- Customer Name -->
+                        <div>
+                            <label for="cust-name" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">3. Aapka Naam *</label>
+                            <input type="text" id="cust-name" required placeholder="Jaise: Rahul Sharma" class="w-full rounded-xl border-2 border-stone-200 bg-white px-4 py-3 text-sm font-medium text-stone-800 placeholder:text-stone-400 focus:border-saffron-500 focus:outline-none">
+                        </div>
+
+                        <!-- Lucknow Area / Address -->
+                        <div>
+                            <label for="cust-area" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-1.5">4. Lucknow Area / Address *</label>
+                            <input type="text" id="cust-area" required placeholder="Jaise: Gomti Nagar, Aliganj, Indira Nagar..." class="w-full rounded-xl border-2 border-stone-200 bg-white px-4 py-3 text-sm font-medium text-stone-800 placeholder:text-stone-400 focus:border-saffron-500 focus:outline-none">
+                        </div>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="pt-2">
+                        <button type="submit" class="w-full flex items-center justify-center gap-2.5 bg-leaf-600 hover:bg-leaf-700 text-white font-extrabold text-base py-4 px-6 rounded-2xl shadow-lg shadow-leaf-600/25 transition active:scale-95">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                            <span>Book via WhatsApp (8303665680)</span>
+                        </button>
+                        <p class="text-center text-xs text-stone-500 mt-3">
+                            Alternate Number: <a href="tel:6387065680" class="font-bold text-stone-700 hover:underline">6387065680</a> • Payment via UPI / Cash on Confirmation
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Delivery Schedule & Service Guidelines -->
+    <section id="delivery" class="py-14 sm:py-16 bg-cream border-t border-orange-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-leaf-700">Samay Aur Niyam</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-stone-900 mt-1">Delivery Timings & Lucknow Coverage</h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-6 mb-8">
+                <!-- Lunch Timing Card -->
+                <div class="bg-white rounded-2xl p-6 border border-orange-100 shadow-sm flex items-start gap-4">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-3xl shrink-0">☀️</div>
+                    <div>
+                        <span class="text-xs font-bold uppercase text-amber-700 bg-amber-50 px-2.5 py-0.5 rounded-md">Dopahar Ka Khana</span>
+                        <h3 class="text-xl font-extrabold text-stone-900 mt-1">11:00 AM – 1:00 PM</h3>
+                        <p class="text-sm text-stone-600 mt-1">Same-day lunch booking ke liye subah <strong>9:30 AM</strong> tak order confirm karein.</p>
+                    </div>
+                </div>
+
+                <!-- Dinner Timing Card -->
+                <div class="bg-white rounded-2xl p-6 border border-orange-100 shadow-sm flex items-start gap-4">
+                    <div class="w-14 h-14 rounded-2xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-3xl shrink-0">🌙</div>
+                    <div>
+                        <span class="text-xs font-bold uppercase text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded-md">Raat Ka Khana</span>
+                        <h3 class="text-xl font-extrabold text-stone-900 mt-1">7:00 PM – 9:00 PM</h3>
+                        <p class="text-sm text-stone-600 mt-1">Same-day dinner booking ke liye shaam <strong>5:00 PM</strong> tak order confirm karein.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lucknow Areas & Zomato Note -->
+            <div class="bg-white rounded-2xl p-6 border border-orange-100 flex flex-col md:flex-row items-center justify-between gap-4">
+                <div class="text-center md:text-left">
+                    <h4 class="text-base font-extrabold text-stone-900">📍 Lucknow Service Areas</h4>
+                    <p class="text-sm text-stone-600 mt-1">Gomti Nagar, Indira Nagar, Aliganj, Hazratganj, Mahanagar, Jankipuram, Vikas Nagar, Ashiyana & nearby locations.</p>
+                </div>
+                <div class="shrink-0 flex items-center gap-2 bg-red-50 border border-red-200 px-4 py-2.5 rounded-xl">
+                    <span class="w-2.5 h-2.5 rounded-full bg-red-600 animate-ping"></span>
+                    <span class="text-xs sm:text-sm font-extrabold text-red-700">Also Available on Zomato</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-stone-900 text-stone-300 pt-12 pb-24 sm:pb-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 pb-8 border-b border-stone-800">
+                <!-- Brand Column -->
+                <div>
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <div class="w-9 h-9 rounded-xl bg-saffron-600 flex items-center justify-center text-white font-bold text-lg">🍱</div>
+                        <span class="text-2xl font-extrabold text-white">Bite<span class="text-saffron-500">Ghar</span></span>
+                    </div>
+                    <p class="text-sm text-stone-400 leading-relaxed mb-4">
+                        Lucknow ka bharosemand 100% Pure Vegetarian Home-Style Tiffin & Meal Subscription Service. Ghar jaisa swaad, har roz.
+                    </p>
+                    <span class="inline-flex items-center gap-2 bg-stone-800 border border-stone-700 text-xs font-bold text-leaf-400 px-3 py-1.5 rounded-lg">
+                        ● 100% Pure Veg Kitchen
+                    </span>
+                </div>
+
+                <!-- Direct Contact Column -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-3">Call & WhatsApp Order</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li>
+                            <a href="tel:8303665680" class="inline-flex items-center gap-2 text-white hover:text-saffron-400 font-semibold transition">
+                                <span class="bg-stone-800 p-2 rounded-lg">📞</span>
+                                <span>+91 83036 65680 (Primary / WhatsApp)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:6387065680" class="inline-flex items-center gap-2 text-white hover:text-saffron-400 font-semibold transition">
+                                <span class="bg-stone-800 p-2 rounded-lg">📱</span>
+                                <span>+91 63870 65680 (Alternate Support)</span>
+                            </a>
+                        </li>
+                        <li class="text-stone-400 text-xs pt-1">
+                            📍 Lucknow, Uttar Pradesh, India
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links & Zomato -->
+                <div>
+                    <h4 class="text-white font-bold text-base mb-3">Quick Links</h4>
+                    <div class="flex flex-wrap gap-2 mb-4 text-xs font-semibold">
+                        <a href="#weekly-menu" class="bg-stone-800 hover:bg-stone-700 px-3 py-2 rounded-lg text-stone-200 transition">Weekly Menu</a>
+                        <a href="#plans" class="bg-stone-800 hover:bg-stone-700 px-3 py-2 rounded-lg text-stone-200 transition">Subscription Plans</a>
+                        <a href="#order-box" class="bg-stone-800 hover:bg-stone-700 px-3 py-2 rounded-lg text-stone-200 transition">Book Trial Meal</a>
+                    </div>
+                    <div class="inline-flex items-center gap-2 bg-red-600/20 border border-red-500/40 text-red-300 text-xs font-bold px-3.5 py-2 rounded-xl">
+                        <span>🍽️ Search <strong>"BiteGhar"</strong> on Zomato</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-500">
+                <p>© <span id="year"></span> BiteGhar Lucknow. All rights reserved.</p>
+                <p>Pure Vegetarian Home Kitchen • Made with ❤️ in Lucknow</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Bottom Right) -->
+    <a href="https://wa.me/918303665680?text=Namaste%20BiteGhar!%20Mujhe%20tiffin%20service%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener noreferrer" aria-label="Order on WhatsApp" class="fixed bottom-5 right-5 z-50 flex items-center gap-2 bg-leaf-600 hover:bg-leaf-700 text-white font-bold px-4 py-3.5 rounded-full shadow-2xl shadow-leaf-900/40 animate-whatsapp transition">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span class="text-sm pr-1">WhatsApp Order</span>
+    </a>
+
+    <!-- JavaScript for Interactive Menu & WhatsApp Booking -->
+    <script>
+        // 1. Weekly Pure Veg Menu Data (Monday to Sunday)
+        const weeklyMenuData = [
+            {
+                short: "Mon",
+                fullTitle: "Monday (Somvaar)",
+                tag: "Healthy Start",
+                lunch: [
+                    "Yellow Dal Tadka (Ghee)",
+                    "Aloo Gobhi Matar Sabzi",
+                    "4 Soft Phulka Roti + Steamed Rice",
+                    "Fresh Cucumber-Onion Salad & Pickle"
+                ],
+                dinner: [
+                    "Dal Fry (Homestyle)",
+                    "Bhindi Do Pyaza / Seasonal Green Veg",
+                    "4 Soft Phulka Roti + Jeera Rice",
+                    "Green Chutney & Salad"
+                ]
+            },
+            {
+                short: "Tue",
+                fullTitle: "Tuesday (Mangalvaar)",
+                tag: "Comfort Thali",
+                lunch: [
+                    "Punjabi Kadhi Pakora",
+                    "Jeera Aloo Dhaniya",
+                    "4 Soft Phulka Roti + Steamed Rice",
+                    "Roasted Papad & Salad"
+                ],
+                dinner: [
+                    "Arhar Dal Tadka",
+                    "Mix Veg Kolhapuri (Mild Spice)",
+                    "4 Soft Phulka Roti + Steamed Rice",
+                    "Boondi Raita & Salad"
+                ]
+            },
+            {
+                short: "Wed",
+                fullTitle: "Wednesday (Budhvaar)",
+                tag: "Mid-Week Special",
+                lunch: [
+                    "Home-Style Rajma Masala",
+                    "Aloo Methi / Dry Seasonal Sabzi",
+                    "4 Soft Phulka Roti + Jeera Rice",
+                    "Fresh Salad & Pickle"
+                ],
+                dinner: [
+                    "Moong Dal Tadka (Light & Healthy)",
+                    "Matar Paneer (Homestyle Gravy)",
+                    "4 Soft Phulka Roti + Steamed Rice",
+                    "Fresh Salad"
+                ]
+            },
+            {
+                short: "Thu",
+                fullTitle: "Thursday (Guruvaar)",
+                tag: "Protein Rich",
+                lunch: [
+                    "Chana Dal Lauki",
+                    "Aloo Baingan / Seasonal Sabzi",
+                    "4 Soft Phulka Roti + Steamed Rice",
+                    "Dahi / Raita & Salad"
+                ],
+                dinner: [
+                    "Dal Makhani (Light Home Recipe)",
+                    "Soya Chaap / Aloo Shimla Mirch",
+                    "4 Soft Phulka Roti + Steamed Rice",
+                    "Onion Salad & Pickle"
+                ]
+            },
+            {
+                short: "Fri",
+                fullTitle: "Friday (Shukravaar)",
+                tag: "Lucknow Favourite",
+                lunch: [
+                    "Pindi Chole Masala",
+                    "Aloo Tamatar Rassedar",
+                    "4 Soft Phulka Roti + Steamed Rice",
+                    "Mint Chutney & Salad"
+                ],
+                dinner: [
+                    "Mixed Panchratna Dal",
+                    "Palak Paneer / Seasonal Saag",
+                    "4 Soft Phulka Roti + Jeera Rice",
+                    "Fresh Salad & Pickle"
+                ]
+            },
+            {
+                short: "Sat",
+                fullTitle: "Saturday (Shanivaar)",
+                tag: "Weekend Light",
+                lunch: [
+                    "Moong Dal Khichdi / Dal Tadka",
+                    "Aloo Chokha & Dum Aloo",
+                    "4 Soft Phulka Roti + Rice",
+                    "Papad, Curd & Pickle"
+                ],
+                dinner: [
+                    "Masoor Dal Fry",
+                    "Kadhai Paneer (Less Oil)",
+                    "4 Soft Phulka Roti + Steamed Rice",
+                    "Fresh Salad"
+                ]
+            },
+            {
+                short: "Sun",
+                fullTitle: "Sunday (Ravivaar)",
+                tag: "🌟 Sunday Feast",
+                lunch: [
+                    "Shahi / Butter Paneer Masala",
+                    "Dal Tadka + Seasonal Dry Sabzi",
+                    "4 Ghee Phulka Roti + Veg Pulao",
+                    "Sweet Dish (Kheer / Halwa) & Raita"
+                ],
+                dinner: [
+                    "Light Yellow Dal Tadka",
+                    "Aloo Matar / Mix Veg",
+                    "4 Soft Phulka Roti + Steamed Rice",
+                    "Fresh Salad & Pickle"
+                ]
+            }
+        ];
+
+        const dayTabsContainer = document.getElementById('day-tabs');
+        const menuDayTitle = document.getElementById('menu-day-title');
+        const menuSpecialTag = document.getElementById('menu-special-tag');
+        const lunchList = document.getElementById('lunch-items');
+        const dinnerList = document.getElementById('dinner-items');
+
+        // Determine current day index (0 = Mon ... 6 = Sun)
+        const jsDay = new Date().getDay(); // 0 is Sunday, 1 is Monday
+        let activeDayIndex = jsDay === 0 ? 6 : jsDay - 1;
+
+        function renderMenu(index) {
+            activeDayIndex = index;
+            const dayData = weeklyMenuData[index];
+
+            // Update Tabs UI
+            dayTabsContainer.innerHTML = weeklyMenuData.map((item, idx) => {
+                const isActive = idx === activeDayIndex;
+                return `
+                    <button type="button" onclick="renderMenu(${idx})"
+                        class="shrink-0 px-4 sm:px-5 py-2.5 rounded-xl font-bold text-sm transition cursor-pointer ${
+                            isActive
+                            ? 'bg-saffron-600 text-white shadow-md shadow-saffron-600/25 scale-105'
+                            : 'bg-white text-stone-700 border border-orange-100 hover:bg-saffron-50'
+                        }">
+                        ${item.short}
+                    </button>
+                `;
+            }).join('');
+
+            // Update Header & Lists
+            menuDayTitle.textContent = dayData.fullTitle;
+            menuSpecialTag.textContent = dayData.tag;
+
+            lunchList.innerHTML = dayData.lunch.map(dish => `
+                <li class="flex items-start gap-2.5">
+                    <span class="text-leaf-600 font-bold mt-0.5">✓</span>
+                    <span>${dish}</span>
+                </li>
+            `).join('');
+
+            dinnerList.innerHTML = dayData.dinner.map(dish => `
+                <li class="flex items-start gap-2.5">
+                    <span class="text-leaf-600 font-bold mt-0.5">✓</span>
+                    <span>${dish}</span>
+                </li>
+            `).join('');
+        }
+
+        // Initialize Menu on Load
+        renderMenu(activeDayIndex);
+
+        // 2. Helper to select a plan card and scroll smoothly to booking form
+        function selectPlanAndScroll(planValue) {
+            const planSelect = document.getElementById('plan-select');
+            planSelect.value = planValue;
+            document.getElementById('order-box').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => {
+                document.getElementById('cust-name').focus();
+            }, 500);
+        }
+
+        // 3. WhatsApp Booking Form Submission
+        document.getElementById('whatsapp-booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const plan = document.getElementById('plan-select').value;
+            const mealType = document.getElementById('meal-type-select').value;
+            const name = document.getElementById('cust-name').value.trim();
+            const area = document.getElementById('cust-area').value.trim();
+
+            if (!name || !area) return;
+
+            const message = `Namaste BiteGhar! 🍱\nMujhe Pure Veg Tiffin book karna hai:\n\n• *Name:* ${name}\n• *Plan:* ${plan}\n• *Meal Type:* ${mealType}\n• *Lucknow Area/Address:* ${area}\n\nPlease confirm availability & details.`;
+
+            const whatsappUrl = `https://wa.me/918303665680?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
